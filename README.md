@@ -12,7 +12,7 @@ A desktop-based habit tracker built with Electron.js, Node.js, HTML, CSS, and Ja
 
 ## How to run
 1. Install [Node.js](https://nodejs.org)
-2. Clone the repository: `git clone https://github.com/YOUR-USERNAME/level-up-habit-tracker.git`
+2. Clone the repository: `git clone https://github.com/MuntacirShompod14/level-up-habit-tracker.git`
 3. `cd level-up-habit-tracker`
 4. `npm install`
 5. `npm start`
@@ -21,4 +21,3 @@ A desktop-based habit tracker built with Electron.js, Node.js, HTML, CSS, and Ja
 - Edit habits
 - Weekly and monthly charts
 - Badges for streak milestones
-- Dark mode
