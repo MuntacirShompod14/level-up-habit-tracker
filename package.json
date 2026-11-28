@@ -1,0 +1,14 @@
+{
+  "name": "level-up-habit-tracker",
+  "version": "1.0.0",
+  "description": "A desktop habit tracker with streaks, XP and levels, built with Electron.js",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Muntacirul Islam Shompod",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}

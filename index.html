@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Level Up: Habit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="player">
+    <div class="level-badge"><span id="level">1</span></div>
+    <div class="xp-block">
+      <h1>Level Up</h1>
+      <div class="xp-bar"><div id="xpFill"></div></div>
+      <p id="xpText">0 / 100 XP</p>
+    </div>
+  </header>
+
+  <section class="stats">
+    <div><strong id="doneToday">0/0</strong><span>done today</span></div>
+    <div><strong id="percent">0%</strong><span>completion today</span></div>
+    <div><strong id="bestStreak">0</strong><span>best streak (days)</span></div>
+  </section>
+
+  <form id="habitForm" class="add">
+    <input id="habitName" placeholder="New habit, e.g. Read 20 pages" maxlength="60" required>
+    <input id="habitGoal" placeholder="Goal (optional)" maxlength="60">
+    <button type="submit">Add habit</button>
+  </form>
+
+  <main id="habitList"></main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
